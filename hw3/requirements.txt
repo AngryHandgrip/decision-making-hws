@@ -1,0 +1,14 @@
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.6
+pyarrow>=12
+matplotlib>=3.7
+seaborn>=0.12
+tqdm>=4.66
+optuna>=3.5
+xgboost>=2.0
+lightgbm>=4.0
+catboost>=1.2.8
+threadpoolctl>=3.1
+ipykernel>=6
